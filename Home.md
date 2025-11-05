@@ -60,29 +60,35 @@ cd web && npm i && npm start
 # stack completa (DB/Redis/etc.)
 docker compose up -d
 Módulos do Sistema
-Mapeamento rápido dos diretórios locais (OneDrive). Use como referência de documentação detalhada por página própria.
+Módulos
+> Integração ERP
+> Pessoas
+> Contencioso
+> Contratos
+> Instituições
+> Procurações
+> Marcas Patentes e DI
+> Requisições;
+> Financeiro
+> Imobiliário
+> Documentos
+> Consultivo
 
-Módulo	Caminho
-Requisições	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Módulo Requisições
-Time-sheet	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Módulo Time-sheet
-Parker — Análises Preditivas	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Parker - Análises Preditivas
-Semicustomização	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Semicustomização
-Start (bootstrap)	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\start
-Tabelas Contencioso	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Tabelas Contencioso
-Tabelas Genéricas	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Tabelas Genéricas
-Administração do Sistema	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Administração do Sistema
-Aplicativos	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Aplicativos
-Atualização Monetária	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Atualização Monetária
-Lista de permissões	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Lista de permissões
-Lista de relatórios	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Lista de relatórios
-Lista de tarefas	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Lista de tarefas
-Análises Gerenciais	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Módulo Análises Gerenciais
-Consultivo	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Módulo Consultivo
-Contencioso	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Módulo Contencioso
-Financeiro	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Módulo Financeiro
-Imobiliária	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Módulo Imobiliária
-Integração ERP	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Módulo Integração ERP
-README geral	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\README.md
+funcionalidades:
+> Time-sheet;
+> Análises Preditivas (consulte C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\Parker - Análises Preditivas);
+> Semicustomização
+> Start (bootstrap)
+> Tabelas Contencioso
+> Tabelas Genéricas
+> Administração do Sistema
+> Aplicativos
+> Atualização Monetária
+> Lista de permissões
+> Lista de relatórios
+> Lista de tarefas
+> Análises Gerenciais
+README geral	C:\Users\Gustavo_ri\OneDrive\FusioneCore\Sistema\README.mdSistema\README.md
 
 Relacionados: Pessoas, Procurações e Integrações (PJe, DataJud) ficam documentados nos módulos correspondentes.
 
